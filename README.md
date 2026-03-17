@@ -7,7 +7,7 @@ This project uses **SeleniumBase UC (Undetected Mode)** to scrape news data from
 ### 1. Create a Virtual Environment
 It is recommended to use a virtual environment to keep your global Python installation clean.
 
-Ensure you are in the folder with scarper.py and requirements.txt
+Ensure you are in the folder with scraper.py and requirements.txt
 
 **Windows:**
 ```bash
